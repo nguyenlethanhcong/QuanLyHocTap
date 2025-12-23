@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <!-- Cột Tên Môn -->
+    <TextView
+        android:id="@+id/tvGradeSubject"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:text="Lập trình Android"
+        android:textColor="#2C3E50"
+        android:textStyle="bold" />
+
+    <!-- Cột Học Kỳ -->
+    <TextView
+        android:id="@+id/tvGradeSemester"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:gravity="center"
+        android:text="Kỳ 1"
+        android:textColor="#7F8C8D" />
+
+    <TextView
+        android:id="@+id/tvGradeCredits"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:textColor="#7F8C8D" />
+
+    <TextView
+        android:id="@+id/tvGradeScore"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:textColor="#E74C3C"
+        android:textStyle="bold" />
+</LinearLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F4F7F6">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GIAO BÀI TẬP MỚI"
+        android:textSize="20sp"
+        android:layout_gravity="center"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn môn học:"/>
+    <Spinner
+        android:id="@+id/spnAsgSubject"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+
+    <EditText
+        android:id="@+id/edtAsgTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nội dung bài tập..."
+        android:layout_marginTop="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+        <EditText
+            android:id="@+id/edtAsgDeadline"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Hạn chót"
+            android:focusable="false" />
+        <Button
+            android:id="@+id/btnPickDateTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chọn hạn" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+        <Button android:id="@+id/btnAddAsg" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Thêm" />
+        <Button android:id="@+id/btnUpdateAsg" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Sửa" />
+        <Button android:id="@+id/btnDeleteAsg" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Xóa" />
+    </LinearLayout>
+
+    <!-- Nút thoát nằm dưới các nút chức năng -->
+    <Button
+        android:id="@+id/btnExitAsg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thoát"/>
+
+    <ListView
+        android:id="@+id/lvAssignments"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp"
+        android:divider="#00000000"
+        android:dividerHeight="8dp" />
+</LinearLayout>

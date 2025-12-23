@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:elevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/tvItAsgSubject"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tên Môn"
+            android:textStyle="bold"
+            android:textColor="#3F51B5" />
+        <TextView
+            android:id="@+id/tvItAsgDeadline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hạn chót"
+            android:textColor="#E74C3C" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvItAsgTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Nội dung bài tập"
+        android:textSize="16sp"
+        android:textColor="#2C3E50" />
+</LinearLayout>

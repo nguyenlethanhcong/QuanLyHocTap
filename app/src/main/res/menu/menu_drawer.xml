@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mn_TrangChu"
+        android:icon="@drawable/baseline_home_24"
+        android:title="Trang Chủ" />
+
+    <item
+        android:id="@+id/mn_QLMH"
+
+        android:title="Quản Lý Môn Học" />
+
+    <item
+        android:id="@+id/mn_QLDiem"
+
+        android:title="Nhập Điểm" />
+
+    <item
+        android:id="@+id/mn_QLThoiKhoaBieu"
+
+        android:title="Thời Khóa Biểu" />
+
+    <item
+        android:id="@+id/mn_GiaoBai"
+
+        android:title="Giao Bài Tập" />
+
+    <item
+        android:id="@+id/mn_ThongKe"
+
+        android:title="Thống kê" />
+
+    <item
+        android:id="@+id/mn_Thoat"
+
+        android:title="Thoát" />
+</menu>

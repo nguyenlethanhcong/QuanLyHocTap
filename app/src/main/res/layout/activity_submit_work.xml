@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F8F9FA">
+
+    <!-- Header Thông tin môn học -->
+    <TextView
+        android:id="@+id/tvSubmitSubName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên môn học"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+
+    <TextView
+        android:id="@+id/tvSubmitTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tiêu đề bài tập"
+        android:textSize="18sp"
+        android:layout_marginTop="8dp"
+        android:textColor="#2C3E50"/>
+
+    <!-- Phần hiển thị Ngày Giờ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="15dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_menu_recent_history"
+            android:contentDescription="Clock" />
+
+        <TextView
+            android:id="@+id/tvSubmitDeadline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hạn chót: 00/00/0000 00:00"
+            android:layout_marginStart="8dp"
+            android:textSize="16sp"
+            android:textStyle="italic"
+            android:textColor="#E74C3C"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginVertical="20dp"/>
+
+    <!-- Trạng thái file -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tài liệu đính kèm:"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvFileName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chưa có file được chọn"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"
+        android:background="#FFFFFF"
+        android:textColor="#7F8C8D"/>
+
+    <Button
+        android:id="@+id/btnChooseFile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CHỌN FILE TỪ MÁY"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#34495E"/>
+
+    <Button
+        android:id="@+id/btnSubmitWork"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="XÁC NHẬN NỘP BÀI"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#27AE60"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✓ ĐÃ NỘP BÀI THÀNH CÔNG"
+        android:textColor="#27AE60"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:visibility="gone"/>
+
+</LinearLayout>

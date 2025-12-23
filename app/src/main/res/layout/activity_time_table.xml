@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F4F7F6">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="QUẢN LÝ THỜI KHÓA BIỂU"
+            android:layout_gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#3F51B5"
+            android:layout_centerVertical="true" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn Thứ:"/>
+    <Spinner
+        android:id="@+id/spnDay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn môn học:" android:layout_marginTop="10dp"/>
+    <Spinner
+        android:id="@+id/spnSubjectName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn Tiết học:" android:layout_marginTop="10dp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Spinner android:id="@+id/spnStartLesson" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="đến" android:layout_marginHorizontal="10dp"/>
+        <Spinner android:id="@+id/spnEndLesson" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="15dp">
+        <Button android:id="@+id/btnAddT" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Thêm" />
+        <Button android:id="@+id/btnUpdateT" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Sửa" />
+        <Button android:id="@+id/btnDeleteT" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Xóa" />
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnExitT"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thoát"/>
+
+
+    <ListView
+        android:id="@+id/lvTimetable"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp" />
+</LinearLayout>

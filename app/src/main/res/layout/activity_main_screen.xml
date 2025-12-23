@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".MainScreen">
+
+    <!-- Phần nội dung chính của app (có thể là Fragment hoặc layout khác) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Toolbar (ActionBar) -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+        <!-- Container cho nội dung chính (thay Fragment hoặc Activity khác) -->
+        <Button
+            android:id="@+id/btnViewSubjects"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Xem tất cả môn học"
+            android:backgroundTint="#2C3E50"
+            android:textColor="#FFFFFF"
+            app:icon="@android:drawable/ic_menu_agenda"
+            android:layout_gravity="center"
+            android:padding="16dp"
+            android:layout_marginTop="20dp" />
+        <Button
+            android:id="@+id/btnViewGrades"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Xem bảng điểm"
+            android:backgroundTint="#E67E22"
+            android:textColor="#FFFFFF"
+            app:icon="@android:drawable/ic_menu_sort_by_size"
+            android:layout_gravity="center"
+            android:padding="16dp"
+            android:layout_marginTop="10dp" />
+        <Button
+            android:id="@+id/btnViewTimeTables"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Xem thời khóa biểu"
+            android:backgroundTint="#E67E22"
+            android:textColor="#FFFFFF"
+            app:icon="@android:drawable/ic_menu_sort_by_size"
+            android:layout_gravity="center"
+            android:padding="16dp"
+            android:layout_marginTop="10dp" />
+        <Button
+            android:id="@+id/btnViewAssignments"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Xem bài tập"
+            android:backgroundTint="#E67E22"
+            android:textColor="#FFFFFF"
+            app:icon="@android:drawable/ic_menu_sort_by_size"
+            android:layout_gravity="center"
+            android:padding="16dp"
+            android:layout_marginTop="10dp" />
+
+
+    </LinearLayout>
+
+    <!-- Navigation Drawer (menu bên trái) -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="true"
+        app:headerLayout="@layout/nav_header"
+        app:menu="@menu/menu_drawer" />
+
+
+</androidx.drawerlayout.widget.DrawerLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvColCode"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="MH001"
+        android:textColor="#E67E22"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvColName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:text="Lập trình Android"
+        android:textColor="#2C3E50" />
+
+    <TextView
+        android:id="@+id/tvColSemester"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:text="Lập trình Android"
+        android:textColor="#2C3E50" />
+
+    <TextView
+        android:id="@+id/tvColCredits"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="3"
+        android:textColor="#2C3E50"
+        android:gravity="center" />
+</LinearLayout>
